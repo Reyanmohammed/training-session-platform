@@ -1,0 +1,34 @@
+.dashboard {
+  padding: 40px;
+}
+
+.dashboard h1 {
+  margin-bottom: 30px;
+}
+
+.dashboard-cards {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+.dashboard-card {
+  background-color: white;
+
+  padding: 30px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.dashboard-card h2 {
+  margin-bottom: 20px;
+}
+
+.dashboard-card p {
+  font-size: 30px;
+  font-weight: bold;
+}

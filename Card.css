@@ -1,0 +1,49 @@
+.topic-card {
+  background-color: white;
+
+  padding: 25px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.topic-card h2 {
+  margin-bottom: 15px;
+}
+
+.topic-card p {
+  margin-bottom: 15px;
+}
+
+.topic-card span {
+  background-color: #2563eb;
+
+  color: white;
+
+  padding: 5px 12px;
+
+  border-radius: 5px;
+}
+
+.card-buttons {
+  margin-top: 20px;
+
+  display: flex;
+
+  gap: 10px;
+}
+
+.card-buttons button {
+  padding: 10px 15px;
+
+  border: none;
+
+  background-color: #2563eb;
+
+  color: white;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
